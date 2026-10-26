@@ -7,7 +7,9 @@ See the deployed project at [cuscheduler.com](https://www.cuscheduler.com)!
 
 # How to deploy/test
 
-After cloning the repo, run `npm run dev` to create a local instance of the tool
+After cloning the repo, run `npm i` and `npm run dev` to create a local instance of the tool
+
+For production, install docker and put the certs into `/etc/letsencrypt/live/cuscheduler.com/` in the host file system. Run `docker compose up -d`
 
 ## Details
 
