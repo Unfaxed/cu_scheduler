@@ -1,9 +1,9 @@
 import styles from "../styles/Main.module.css";
 import Image from "next/image";
 
-export default function ListElement({text, key, onClick, onDelete, error}){
+export default function ListElement({text, onClick, onDelete, error}){
     
-    return (<div className={styles.list_element} key={key}>
+    return (<div className={styles.list_element}>
         <div style={{width: "100%", padding: "17px", paddingBottom: "0", minHeight: "40px", color: error ? "#FF2200" : "inherit"}} onClick={() => onClick()}>
             <span>{text}</span>
         </div>

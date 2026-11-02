@@ -403,7 +403,7 @@ export default function Index({ srcdb, semester}) {
                         <div style={{marginTop: "15px"}}>
                             <div className={styles.card} style={schedulePage.preschedule.length == 0 ? {} : {paddingTop: 0}}>
                                 {schedulePage.preschedule.map((cl, i) => (
-                                    <ListElement key={"class-chip-" + i} text={cl.title + " " + cl.type} onClick={(event) => {
+                                    <ListElement key={"class-chip-" + i} text={cl.title + " " + cl.type} onClick={() => {
                                         schedulePage.setClassSubmenu(i)
                                     }} onDelete={() => schedulePage.removePrescheduleClass(cl)} error={cl.title == schedulePage.conflict_class}></ListElement>
                                 ))}

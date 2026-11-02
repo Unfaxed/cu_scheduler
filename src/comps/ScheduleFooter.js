@@ -5,8 +5,8 @@ import { useState } from "react";
 
 export default function ScheduleFooter(){
 
-    const [linkedin_hover, setLinkedInHover] = useState(false);
-    const [github_hover, setGithubHover] = useState(false);
+    const [linkedinHover, setLinkedInHover] = useState(false);
+    const [githubHover, setGithubHover] = useState(false);
 
     return (
         <div className={styles.schedule_footer_container}>
@@ -17,12 +17,12 @@ export default function ScheduleFooter(){
                     </div>
                     <div style={{marginTop: "2px"}}>
                         <Link target="_blank" href="https://www.linkedin.com/in/alexm01/" onMouseOver={() => setLinkedInHover(true)} onMouseOut={() => setLinkedInHover(false)}>
-                            <Image src={linkedin_hover ? "/icons/linkedin_hover.png" : "/icons/linkedin.png"} width="18" height="18" alt="LinkedIn"></Image>
+                            <Image src={linkedinHover ? "/icons/linkedin_hover.png" : "/icons/linkedin.png"} width="18" height="18" alt="LinkedIn"></Image>
                         </Link>
                     </div>
                     <div style={{marginTop: "2px"}}>
-                        <Link target="_blank" href="https://www.github.com/standardProton/cu_scheduler" onMouseOver={() => setGithubHover(true)} onMouseOut={() => setGithubHover(false)}>
-                            <Image src={github_hover ? "/icons/github_hover.png" : "/icons/github.png"} width="18" height="18" alt="GitHub Source"></Image>
+                        <Link target="_blank" href="https://www.github.com/Unfaxed/cu_scheduler" onMouseOver={() => setGithubHover(true)} onMouseOut={() => setGithubHover(false)}>
+                            <Image src={githubHover ? "/icons/github_hover.png" : "/icons/github.png"} width="18" height="18" alt="GitHub Source"></Image>
                         </Link>
                     </div>
                 </div>

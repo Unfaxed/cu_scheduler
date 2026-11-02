@@ -56,8 +56,8 @@ export default function ClassSubmenu({cl, state, submit}) {
                 sx={{color: "white", width: "90%"}}
                 onChange={handleEnrolledChange}>
                     <MenuItem value={0}>None</MenuItem>
-                    {cl.offerings.map((offering) => (
-                        <MenuItem value={offering.section}>{"Section " + offering.section}</MenuItem>
+                    {cl.offerings.map((offering, i) => (
+                        <MenuItem key={`class-menu-${i}`} value={offering.section}>{"Section " + offering.section}</MenuItem>
                     ))}
                 </Select>
             </div>
